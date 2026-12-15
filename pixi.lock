@@ -37,7 +37,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/cffi-2.1.1-py312h703531f_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cli11-2.7.2-h54a6638_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/cmake-4.5.1-hff7ac6b_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/coal-python-3.0.4-np2py312hce69bd0_2.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/coal-python-3.0.4-np2py312h93d11f8_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/colcon-common-extensions-0.3.0-py312h20c3967_5.conda
       - conda: https://prefix.dev/conda-forge/linux-64/console_bridge-1.0.2-h4dbf13b_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/coverage-7.17.3-py312h8b7ec3f_0.conda
@@ -50,7 +50,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/eigen-5.0.1-h19c2612_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/eigen-abi-5.0.1.80-hf414acd_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/eigen-abi-devel-5.0.1.100-h2fbfb1f_3.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/eigenpy-3.13.0-np2py312ha5c4fac_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/eigenpy-4.0.0-np2py312h55033e9_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/elfutils-0.194-h849f50c_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/epoxy-1.5.10-hb03c661_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/fmt-12.1.0-h76c4fd7_1.conda
@@ -112,7 +112,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/libclang-cpp22.1-22.1.8-default_h0acdd01_11.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libclang-cpp23.1-23.1.6-default_h0acdd01_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libclang13-23.1.6-default_hfbdf21f_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libcoal-3.0.4-hd41af16_2.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libcoal-3.0.4-h14d5d10_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libcups-2.3.3-h7a8fb5f_6.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libcurl-8.23.0-ha042cf0_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libdeflate-1.26-h351257e_0.conda
@@ -178,20 +178,20 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/libpango-1.58.2-hce4e988_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpango-devel-1.58.2-h317d9d0_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpciaccess-0.19-hb03c661_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libpinocchio-4.1.0-h4bcdf98_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libpinocchio-4.1.0-ha3abd05_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpng-1.6.59-h922cc85_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpq-18.7-h3883810_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpsl-0.23.1-hd9e3e90_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libpython-3.12.16-ha57cdbe_0_cpython.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libqdldl-0.1.9-hee9eb32_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libraw-0.22.3-hab3bfc1_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-cartesian-planning-0.8.0-hf690a14_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-core-0.8.0-hf690a14_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-example-models-0.8.0-hf690a14_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-oink-0.8.0-hf690a14_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-rrt-0.8.0-hf690a14_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-simple-ik-0.8.0-hf690a14_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-toppra-0.8.0-hf690a14_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-cartesian-planning-0.9.0-h048a5a8_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-core-0.9.0-h048a5a8_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-example-models-0.9.0-h048a5a8_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-oink-0.9.0-h048a5a8_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-rrt-0.9.0-h048a5a8_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-simple-ik-0.9.0-h048a5a8_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/libroboplan-toppra-0.9.0-h048a5a8_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/librsvg-2.62.4-ha427ee3_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libscotch-7.0.11-int64_h807e49d_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/libsdformat-16.1.0-py311hc3062bf_1.conda
@@ -237,7 +237,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/nspr-4.41-h76ac25a_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/nss-3.118-h445c969_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/numpy-2.5.5-py312he827f4e_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/octomap-1.10.1-h4dbf13b_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/octomap-2.0.1-h4dbf13b_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/openexr-3.5.4-h6fc6928_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/openjpeg-2.5.4-heb1ab33_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/openjph-0.33.0-h2a08dbc_0.conda
@@ -248,7 +248,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/pango-1.58.2-h2f58602_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pcre-8.45-h9c3ff4c_0.tar.bz2
       - conda: https://prefix.dev/conda-forge/linux-64/pcre2-10.49-h8b3dc9c_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/pinocchio-python-4.1.0-np2py312h2e4a55d_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/pinocchio-python-4.1.0-np2py312h9776f3f_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pixman-0.46.4-h54a6638_3.conda
       - conda: https://prefix.dev/conda-forge/linux-64/pkg-config-0.29.2-h1114479_1013.conda
       - conda: https://prefix.dev/conda-forge/linux-64/psutil-7.2.2-py312h1b36aeb_4.conda
@@ -264,15 +264,15 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/qt-main-5.15.15-h0c412b5_8.conda
       - conda: https://prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/rhash-1.4.6-hb03c661_2.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-cartesian-planning-python-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-common-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-core-python-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-example-models-python-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-oink-python-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-python-0.8.0-hfc2019e_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-rrt-python-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-simple-ik-python-0.8.0-np2py312hbfe1cb0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-toppra-python-0.8.0-np2py312hbfe1cb0_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-cartesian-planning-python-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-common-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-core-python-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-example-models-python-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-oink-python-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-python-0.9.0-hfc2019e_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-rrt-python-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-simple-ik-python-0.9.0-np2py312h5500e63_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/roboplan-toppra-python-0.9.0-np2py312h5500e63_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/ruby-4.0.10-h462e025_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/scipy-1.18.1-py312he827f4e_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/sdformat14-14.8.0-h4986cba_5.conda
@@ -703,7 +703,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/cffi-2.1.1-py312h563f9cf_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/cli11-2.7.2-h7ac5ae9_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/cmake-4.5.1-hcbeb305_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/coal-python-3.0.4-np2py312h8d9245a_2.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/coal-python-3.0.4-np2py312hda00374_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/colcon-common-extensions-0.3.0-py312h3262aca_5.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/console_bridge-1.0.2-h45ce4d5_2.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/coverage-7.17.3-py312he7c6268_0.conda
@@ -716,7 +716,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/eigen-5.0.1-hbf0d46f_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/eigen-abi-5.0.1.100-h9a8c16c_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/eigen-abi-devel-5.0.1.100-h1afb6ea_3.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/eigenpy-3.13.0-np2py312h630d85e_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/eigenpy-4.0.0-np2py312h807587f_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/elfutils-0.194-h7d8af26_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/epoxy-1.5.10-he30d5cf_2.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/fmt-12.1.0-h166da81_1.conda
@@ -778,7 +778,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libclang-cpp22.1-22.1.8-default_h01b09c7_11.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libclang-cpp23.1-23.1.6-default_h01b09c7_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libclang13-23.1.6-default_h8b50b4e_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libcoal-3.0.4-h6743baf_2.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libcoal-3.0.4-h4216fdb_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libcups-2.3.3-h4f2b762_6.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libcurl-8.23.0-h86273da_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libdeflate-1.26-h25425e3_0.conda
@@ -846,20 +846,20 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpango-1.58.2-h1a0baab_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpango-devel-1.58.2-h12dfbc4_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpciaccess-0.19-he30d5cf_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libpinocchio-4.1.0-h2d5f279_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libpinocchio-4.1.0-haa686e8_2.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpng-1.6.59-hf9b7768_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpq-18.7-h4d8aa50_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpsl-0.23.1-hb8431ed_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libpython-3.12.16-h3cfa5a6_0_cpython.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libqdldl-0.1.9-hfb11796_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libraw-0.22.3-h522b604_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-cartesian-planning-0.8.0-h6309326_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-core-0.8.0-h6309326_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-example-models-0.8.0-h6309326_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-oink-0.8.0-h6309326_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-rrt-0.8.0-h6309326_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-simple-ik-0.8.0-h6309326_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-toppra-0.8.0-h6309326_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-cartesian-planning-0.9.0-h4e1d805_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-core-0.9.0-h4e1d805_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-example-models-0.9.0-h4e1d805_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-oink-0.9.0-h4e1d805_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-rrt-0.9.0-h4e1d805_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-simple-ik-0.9.0-h4e1d805_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-toppra-0.9.0-h4e1d805_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/librsvg-2.62.4-ha90e91f_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libscotch-7.0.11-int64_h588e91d_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/libsdformat-16.1.0-py311h64dea17_1.conda
@@ -905,7 +905,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/nspr-4.41-habf7c3c_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/nss-3.118-h544fa81_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/numpy-2.5.5-py312hfb93532_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/octomap-1.10.1-h45ce4d5_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/octomap-2.0.1-h45ce4d5_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/openexr-3.5.4-h471631d_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/openjpeg-2.5.4-h504851f_2.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/openjph-0.33.0-hd49596f_0.conda
@@ -916,7 +916,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/pango-1.58.2-ha8baf52_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/pcre-8.45-h01db608_0.tar.bz2
       - conda: https://prefix.dev/conda-forge/linux-aarch64/pcre2-10.49-he574923_0.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/pinocchio-python-4.1.0-np2py312h8b193ea_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/pinocchio-python-4.1.0-np2py312h111be1b_2.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/pixman-0.46.4-h7ac5ae9_3.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/pkg-config-0.29.2-hfbd14cd_1013.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/psutil-7.2.2-py312h898233f_4.conda
@@ -932,15 +932,15 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-aarch64/qt-main-5.15.15-ha9b3be2_8.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/readline-8.3-ha7194a6_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/rhash-1.4.6-he30d5cf_2.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-cartesian-planning-python-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-common-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-core-python-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-example-models-python-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-oink-python-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-python-0.8.0-h22914b5_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-rrt-python-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-simple-ik-python-0.8.0-np2py312h122dcda_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-toppra-python-0.8.0-np2py312h122dcda_1.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-cartesian-planning-python-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-common-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-core-python-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-example-models-python-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-oink-python-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-python-0.9.0-h22914b5_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-rrt-python-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-simple-ik-python-0.9.0-np2py312ha6abc67_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-toppra-python-0.9.0-np2py312ha6abc67_0.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/ruby-4.0.10-hfe717c7_1.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/scipy-1.18.1-py312hfb93532_4.conda
       - conda: https://prefix.dev/conda-forge/linux-aarch64/sdformat14-14.8.0-hc7936bd_5.conda
@@ -1650,31 +1650,31 @@ packages:
   run_exports: {}
   size: 27334519
   timestamp: 1795144570581
-- conda: https://prefix.dev/conda-forge/linux-64/coal-python-3.0.4-np2py312hce69bd0_2.conda
-  sha256: 1e00aa01b59d4a909be6627bcea60c8b531242304d632cbd8fbb54b42e27f62b
-  md5: 37df48e7cf5801b9d96ac35735b779cf
+- conda: https://prefix.dev/conda-forge/linux-64/coal-python-3.0.4-np2py312h93d11f8_4.conda
+  sha256: bbb14eed57d71593082b1a3d8abf4527f42a006cf99c422a7e3bf847a76e31f7
+  md5: de92d71785c30c220d21e6f843a81d3a
   depends:
   - python
   - numpy
-  - libcoal ==3.0.4 hd41af16_2
-  - __glibc >=2.17,<3.0.a0
+  - libcoal ==3.0.4 h14d5d10_4
   - libstdcxx >=15
   - libgcc >=15
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - assimp >=6.0.5,<7.0a0
+  - __glibc >=2.17,<3.0.a0
   - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - python_abi 3.12.* *_cp312
-  - eigenpy >=3.13.0,<3.13.1.0a0
-  - octomap >=1.10.1,<1.11.0a0
-  - libboost-python >=1.90.0,<1.91.0a0
-  - numpy >=1.25,<3
-  - libboost >=1.90.0,<1.91.0a0
   - qhull >=2020.2,<2020.3.0a0
+  - libboost >=1.90.0,<1.91.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  - python_abi 3.12.* *_cp312
+  - numpy >=1.25,<3
+  - libboost-python >=1.90.0,<1.91.0a0
+  - eigenpy >=4.0.0,<4.0.1.0a0
+  - assimp >=6.0.6,<7.0a0
+  - octomap >=2.0.1,<2.1.0a0
   license: BSD-3-Clause
   license_family: BSD
   run_exports: {}
-  size: 1588433
-  timestamp: 1791205666087
+  size: 1588820
+  timestamp: 1796724222476
 - conda: https://prefix.dev/conda-forge/linux-64/colcon-common-extensions-0.3.0-py312h20c3967_5.conda
   sha256: a907e6e369c7d028230ed84a77775c7409ac53c29cf4b8297869ccc8b7706321
   md5: 6b57a50692072527622377a1cecfaf9c
@@ -1859,9 +1859,9 @@ packages:
     - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   size: 14683
   timestamp: 1788951264833
-- conda: https://prefix.dev/conda-forge/linux-64/eigenpy-3.13.0-np2py312ha5c4fac_1.conda
-  sha256: 71102dc135ffed5f1abbdcc683692d015a702ee89c441d450f7e5f7ed3c8efdb
-  md5: 8ba4295f36ea13a701031a7a3cf3f8c1
+- conda: https://prefix.dev/conda-forge/linux-64/eigenpy-4.0.0-np2py312h55033e9_1.conda
+  sha256: 4b664785c46d4776d2c2f7950c561b08e8b6740571e0db8630f3243fdb53ac61
+  md5: 07ccfe32be81e728b21d11e8a9ed842e
   depends:
   - libboost-python-devel
   - python
@@ -1871,15 +1871,15 @@ packages:
   - __glibc >=2.17,<3.0.a0
   - numpy >=1.25,<3
   - python_abi 3.12.* *_cp312
-  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   - libboost-python >=1.90.0,<1.91.0a0
+  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   license: BSD-2-Clause
   license_family: BSD
   run_exports:
     weak:
-    - eigenpy >=3.13.0,<3.13.1.0a0
-  size: 4212517
-  timestamp: 1790159731652
+    - eigenpy >=4.0.0,<4.0.1.0a0
+  size: 4176367
+  timestamp: 1796309147155
 - conda: https://prefix.dev/conda-forge/linux-64/elfutils-0.194-h849f50c_0.conda
   sha256: f71eae7dc8ff9392d225d2d529691b2db16289b7d8009646eeb1adf0caf3937b
   md5: 6da1f998c8ea85ba7692afbb5db72fb9
@@ -2891,28 +2891,28 @@ packages:
     - libclang13 >=23.1.6
   size: 15439272
   timestamp: 1795075498759
-- conda: https://prefix.dev/conda-forge/linux-64/libcoal-3.0.4-hd41af16_2.conda
-  sha256: 46cb85e3fa61f1854e1fe5ddc6126a0ee711c7708e2d77c2ac7d4b16b16a8ee8
-  md5: 1991aaa8e426dbbe4d1743d7b82c00d6
+- conda: https://prefix.dev/conda-forge/linux-64/libcoal-3.0.4-h14d5d10_4.conda
+  sha256: 207ad8651687804c8c683ea42c0e8b91604e54ef70f8c78e6764334e8b54bdcb
+  md5: d2b005e02f7274eb98dadb3d01f0c440
   depends:
   - eigen
   - libboost-devel
   - qhull-static
   - __glibc >=2.17,<3.0.a0
-  - libstdcxx >=15
   - libgcc >=15
+  - libstdcxx >=15
   - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - libboost >=1.90.0,<1.91.0a0
+  - assimp >=6.0.6,<7.0a0
   - qhull >=2020.2,<2020.3.0a0
-  - assimp >=6.0.5,<7.0a0
-  - octomap >=1.10.1,<1.11.0a0
+  - libboost >=1.90.0,<1.91.0a0
+  - octomap >=2.0.1,<2.1.0a0
   license: BSD-3-Clause
   license_family: BSD
   run_exports:
     weak:
     - libcoal >=3.0.4,<3.0.5.0a0
-  size: 1696570
-  timestamp: 1791205666087
+  size: 1697458
+  timestamp: 1796724222476
 - conda: https://prefix.dev/conda-forge/linux-64/libcups-2.3.3-h7a8fb5f_6.conda
   sha256: 205c4f19550f3647832ec44e35e6d93c8c206782bdd620c1d7cf66237580ff9c
   md5: 49c553b47ff679a6a1e9fc80b9c5a2d4
@@ -3868,33 +3868,34 @@ packages:
     - libpciaccess >=0.19,<0.20.0a0
   size: 30070
   timestamp: 1785971678815
-- conda: https://prefix.dev/conda-forge/linux-64/libpinocchio-4.1.0-h4bcdf98_1.conda
-  sha256: 5f8141d3730bd327dd01612913beeeeecb587eb2523469b25c221f07bdfb63a3
-  md5: fabbf7a51975e9045ae8311e04b46a75
+- conda: https://prefix.dev/conda-forge/linux-64/libpinocchio-4.1.0-ha3abd05_2.conda
+  sha256: b5c5375f0d6c94c378a9c016154ccb5dc07cef92e136d95d90127d942bdd22c4
+  md5: 3b7f3e23726d229cbedb90d578949eec
   depends:
   - libboost-devel
   - qhull-static
-  - libstdcxx >=14
-  - libgcc >=14
+  - libstdcxx >=15
+  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
   - _openmp_mutex >=4.5
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - libsdformat >=16.1.0,<17.0a0
-  - qhull >=2020.2,<2020.3.0a0
-  - console_bridge >=1.0.2,<1.1.0a0
-  - urdfdom_headers >=3.0.0,<4.0a0
-  - urdfdom >=6.0.0,<7.0a0
-  - libgz-math >=9.2.0,<10.0a0
   - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - casadi >=3.7.2,<3.8.0a0
+  - console_bridge >=1.0.2,<1.1.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
   - libboost >=1.90.0,<1.91.0a0
+  - octomap >=2.0.1,<2.1.0a0
+  - casadi >=3.7.2,<3.8.0a0
+  - urdfdom_headers >=3.0.1,<4.0a0
+  - urdfdom >=6.0.2,<7.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libsdformat >=16.1.0,<17.0a0
+  - libgz-math >=9.3.0,<10.0a0
   license: BSD-2-Clause
   license_family: BSD
   run_exports:
     weak:
     - libpinocchio >=4.1.0,<4.1.1.0a0
-  size: 5638291
-  timestamp: 1784113943994
+  size: 5713702
+  timestamp: 1796996187577
 - conda: https://prefix.dev/conda-forge/linux-64/libpng-1.6.59-h922cc85_0.conda
   sha256: c7381be8ef713501f6cd2f5ad473e401f2edeaec3c46788296b8dbf0de165e15
   md5: 8c9caf742a485ac688ffa88bbadbf0be
@@ -3984,128 +3985,135 @@ packages:
     - libraw >=0.22.3,<0.23.0a0
   size: 750787
   timestamp: 1793041625190
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-cartesian-planning-0.8.0-hf690a14_1.conda
-  sha256: e62ba6d8bad8dc7692432609986ad10e81a16474177af27d4115e808cbefaa2a
-  md5: 7fb043f57d609d6112d6471f6ac2ad89
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-cartesian-planning-0.9.0-h048a5a8_0.conda
+  sha256: dece7d714aa47d1fecf8228b8c25945efea67530572929a0395f395383600946
+  md5: 2ed0ff28fb6bf94f274c19d3c12104fb
   depends:
-  - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
+  - libroboplan-oink >=0.9.0,<0.9.1.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - libroboplan-toppra >=0.9.0,<0.9.1.0a0
   - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - libroboplan-toppra >=0.8.0,<0.8.1.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
-  - libroboplan-oink >=0.8.0,<0.8.1.0a0
   - qhull >=2020.2,<2020.3.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-cartesian-planning >=0.8.0,<0.8.1.0a0
-  size: 101295
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-core-0.8.0-hf690a14_1.conda
-  sha256: 5808f363745fb61cc98290b440fe8cd2ca4c1ed69c2a76b4951ff70d0ead5b21
-  md5: 5a24ff7c1570d17843956d591bc82c9a
+    - libroboplan-cartesian-planning >=0.9.0,<0.9.1.0a0
+  size: 103552
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-core-0.9.0-h048a5a8_0.conda
+  sha256: a3f34fc2cb95556ce77779312982df42e920bbea75492497448ff32f838e74cd
+  md5: 43fc9260e5734461ad0c334a145fd546
   depends:
   - cpp-expected
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
+  - libpinocchio >=4.1.0,<4.1.1.0a0
   - yaml-cpp >=0.8.0,<0.9.0a0
-  - libcoal >=3.0.4,<3.0.5.0a0
+  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   - tinyxml2 >=11.0.0,<11.1.0a0
-  - libpinocchio >=4.1.0,<4.1.1.0a0
-  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  license: MIT
-  run_exports:
-    weak:
-    - libroboplan-core >=0.8.0,<0.8.1.0a0
-  size: 487819
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-example-models-0.8.0-hf690a14_1.conda
-  sha256: ad087f3bcc311b098c056f3688ceaa525d1f458a61265aa3e25d5940c0c85413
-  md5: 0633c2e31c4f82fd73acc4b3fae04091
-  depends:
-  - libstdcxx >=15
-  - libgcc >=15
-  - __glibc >=2.17,<3.0.a0
-  license: MIT
-  run_exports:
-    weak:
-    - libroboplan-example-models >=0.8.0,<0.8.1.0a0
-  size: 29411313
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-oink-0.8.0-hf690a14_1.conda
-  sha256: 09defe8258cfaf90526a012cca861c35c11e0ac00cda4ab880f400565f2148d2
-  md5: b174b6eeccdec6da14e89126b05ead4f
-  depends:
-  - __glibc >=2.17,<3.0.a0
-  - libstdcxx >=15
-  - libgcc >=15
-  - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
-  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - qhull >=2020.2,<2020.3.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-oink >=0.8.0,<0.8.1.0a0
-  size: 401527
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-rrt-0.8.0-hf690a14_1.conda
-  sha256: 0476d54212e936f75b127daaadd9a42ff4eafdcce8fcf40a9ed5de6282413e6e
-  md5: 8580a025632590b0b774b379f4e14c61
+    - libroboplan-core >=0.9.0,<0.9.1.0a0
+  size: 539028
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-example-models-0.9.0-h048a5a8_0.conda
+  sha256: dea646b53abb5027c530ca253182e7332125c454e628a1124c766b0ce7325c57
+  md5: 19ed48b02012aeb9ffebe9cd24b8e766
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - qhull >=2020.2,<2020.3.0a0
-  - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-rrt >=0.8.0,<0.8.1.0a0
-  size: 104934
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-simple-ik-0.8.0-hf690a14_1.conda
-  sha256: 116f732d3fc1bcfd4ccc2d71a8cf64d251823852904b34baad88664e313ba489
-  md5: 7569dec7b9e4459f3150a7cb79d99a5f
+    - libroboplan-example-models >=0.9.0,<0.9.1.0a0
+  size: 29412243
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-oink-0.9.0-h048a5a8_0.conda
+  sha256: 4f692c425499b3e0af0795fe0dac19b989b7b00cb9e9bf137bc79b7d0d151d58
+  md5: e913f8e87533343010b27c5ef80e0f40
   depends:
+  - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
-  - __glibc >=2.17,<3.0.a0
   - qhull >=2020.2,<2020.3.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-simple-ik >=0.8.0,<0.8.1.0a0
-  size: 144673
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-toppra-0.8.0-hf690a14_1.conda
-  sha256: 4a279161f93999fedd3b7eca4ef85398f6d83a26dcb977c2344fa282b1ad4459
-  md5: ff45699a515471600cdd3b62d7c51ceb
+    - libroboplan-oink >=0.9.0,<0.9.1.0a0
+  size: 397036
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-rrt-0.9.0-h048a5a8_0.conda
+  sha256: b889a73f75eb23220d212f49b511d597df41bc932cb4c313100eea11467aa35c
+  md5: 2df9d2260c74d17f16ee509d281a15a0
+  depends:
+  - __glibc >=2.17,<3.0.a0
+  - libstdcxx >=15
+  - libgcc >=15
+  - libpinocchio >=4.1.0,<4.1.1.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libroboplan-rrt >=0.9.0,<0.9.1.0a0
+  size: 105734
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-simple-ik-0.9.0-h048a5a8_0.conda
+  sha256: 6954cbe5173a26212cf13286d8ffd7f2d6261c6b86772cb600a61f30b858885b
+  md5: 6ad512eb90c55796c57423c4fb76c2f5
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - libpinocchio >=4.1.0,<4.1.1.0a0
   - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   - qhull >=2020.2,<2020.3.0a0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libroboplan-simple-ik >=0.9.0,<0.9.1.0a0
+  size: 145280
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/libroboplan-toppra-0.9.0-h048a5a8_0.conda
+  sha256: d0bfac86f898178f4ebc83795977fcb90911eaf12dd16334a91ca427d2b71869
+  md5: ab2c1a936e54c863e0c492770592cb5b
+  depends:
+  - libstdcxx >=15
+  - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
   - libtoppra >=0.6.11,<0.6.12.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-toppra >=0.8.0,<0.8.1.0a0
-  size: 91539
-  timestamp: 1795112409989
+    - libroboplan-toppra >=0.9.0,<0.9.1.0a0
+  size: 93560
+  timestamp: 1797273740293
 - conda: https://prefix.dev/conda-forge/linux-64/librsvg-2.62.4-ha427ee3_0.conda
   sha256: b8036adad17ceddcef416790131492fd236d34c64a0b2754934903087fa84279
   md5: f9bda2728debbde4c641bd1af103c623
@@ -4797,20 +4805,20 @@ packages:
     - numpy >=1.25,<3
   size: 9256813
   timestamp: 1794816433162
-- conda: https://prefix.dev/conda-forge/linux-64/octomap-1.10.1-h4dbf13b_1.conda
-  sha256: 640090eb8e7090bc1f9a292e7ff07ae8a418832a1180f25d8ef053884a9fcbe8
-  md5: cc54a89bbacf4a207104e71b77d06f2f
+- conda: https://prefix.dev/conda-forge/linux-64/octomap-2.0.1-h4dbf13b_0.conda
+  sha256: 783dc2d87fe77548f0cf3c3def69a96e40c9dbc22c6cdd2da982d322b182cdc5
+  md5: 0e28b3b07d069fbdf17fef1761c2bb62
   depends:
-  - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
   license: BSD-3-Clause
   license_family: BSD
   run_exports:
     weak:
-    - octomap >=1.10.1,<1.11.0a0
-  size: 267108
-  timestamp: 1790285666748
+    - octomap >=2.0.1,<2.1.0a0
+  size: 285302
+  timestamp: 1795686205896
 - conda: https://prefix.dev/conda-forge/linux-64/openexr-3.5.4-h6fc6928_0.conda
   sha256: 589ab5ee2a4dcee04e1d7d1bef2bb7583727b59a37942d18f0be540c206eef5e
   md5: 72cac35634f2f318c87ca3682e404891
@@ -4963,29 +4971,30 @@ packages:
     - pcre2 >=10.49,<10.50.0a0
   size: 1234818
   timestamp: 1793902484896
-- conda: https://prefix.dev/conda-forge/linux-64/pinocchio-python-4.1.0-np2py312h2e4a55d_1.conda
-  sha256: bc2c8a6b430b08fef1f3028538b01313fefdfa28fa4e9ea6cff0b46a5f6c4aac
-  md5: 70b4b10a42d6d44a4a5ac8e660ff788c
+- conda: https://prefix.dev/conda-forge/linux-64/pinocchio-python-4.1.0-np2py312h9776f3f_2.conda
+  sha256: a3efd72ff44896c37445a68f394a3e5e334a07aa600dbee2534f737d92707609
+  md5: 2429760c00ef4154ac9d3998eafe5e2c
   depends:
   - python
   - coal-python
-  - libpinocchio ==4.1.0 h4bcdf98_1
-  - libstdcxx >=14
-  - libgcc >=14
+  - libpinocchio ==4.1.0 ha3abd05_2
+  - libstdcxx >=15
+  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - casadi >=3.7.2,<3.8.0a0
-  - eigenpy >=3.13.0,<3.13.1.0a0
-  - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libboost >=1.90.0,<1.91.0a0
-  - python_abi 3.12.* *_cp312
-  - numpy >=1.25,<3
-  - libboost-python >=1.90.0,<1.91.0a0
   - eigen-abi >=5.0.1.80,<5.0.1.81.0a0
+  - eigenpy >=4.0.0,<4.0.1.0a0
+  - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
+  - libpinocchio >=4.1.0,<4.1.1.0a0
+  - libboost-python >=1.90.0,<1.91.0a0
+  - libcoal ==3.0.4 h14d5d10_4
+  - casadi >=3.7.2,<3.8.0a0
+  - libboost >=1.90.0,<1.91.0a0
   license: BSD-2-Clause
   license_family: BSD
   run_exports: {}
-  size: 14224248
-  timestamp: 1784113943994
+  size: 14357157
+  timestamp: 1796996187577
 - conda: https://prefix.dev/conda-forge/linux-64/pixman-0.46.4-h54a6638_3.conda
   sha256: 829d8288764282de5a9f7b9169acb75cc7dc0b6c3fe2535cfe87dea3436bbc5d
   md5: 0ee5bb30034b081a1386c1e2c98ab0a7
@@ -5266,194 +5275,203 @@ packages:
     - rhash >=1.4.6,<2.0a0
   size: 194994
   timestamp: 1786731436520
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-cartesian-planning-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: 820b8b6c91f5800e505af6248575ea9148f8b9f2f5161f5e808108e4fd0f98ae
-  md5: 30e70ce5d46025ee6fbec81a320ba377
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-cartesian-planning-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: 47e87c5e5cf4e08f1bc47723918ca01412deaad1687ec0e3dfa7c7a7d3143353
+  md5: 3f0fc40f27e893907d2f8e5cb9e519a0
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
-  - roboplan-oink-python ==0.8.0
-  - roboplan-toppra-python ==0.8.0
-  - __glibc >=2.17,<3.0.a0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
+  - roboplan-oink-python ==0.9.0
+  - roboplan-toppra-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
-  - libroboplan-cartesian-planning >=0.8.0,<0.8.1.0a0
+  - __glibc >=2.17,<3.0.a0
+  - libroboplan-cartesian-planning >=0.9.0,<0.9.1.0a0
   - python_abi 3.12.* *_cp312
-  - libroboplan-oink >=0.8.0,<0.8.1.0a0
   - nanobind-abi ==22
+  - libroboplan-oink >=0.9.0,<0.9.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-cartesian-planning-python >=0.8.0,<0.8.1.0a0
+    - roboplan-cartesian-planning-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 118935
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-common-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: f6f69eb3bae200b5c4ae69d93eee0f37460c7e59c60cc3f913254efc590de6bb
-  md5: fc737e924e439d7c4be8dd720069c0ae
+  size: 119109
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-common-0.9.0-np2py312h5500e63_0.conda
+  sha256: 620c4a20c6b6e1dcd4aecb8cba9441682cac5b3cd836ee3367a6d8394de13cc0
+  md5: ee779288f65fd608ecc51b70187e63e4
   depends:
   - python
   - python_abi 3.12.* *_cp312
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-common >=0.8.0,<0.8.1.0a0
-  size: 31607
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-core-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: d7e90d6210cff8b21aa51dde4b50a800cd014278885b122caf1858d73e5f5d8e
-  md5: d2e43d8074b7094a15c6f1740b26084b
+    - roboplan-common >=0.9.0,<0.9.1.0a0
+  size: 31676
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-core-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: 6d9e0afff8a4b513e7fde79acb664034c6771a74f1285ae6e99738a5293b239c
+  md5: ecfbd805427fc746d2f23d3895418b45
   depends:
   - python
-  - roboplan-common ==0.8.0
+  - roboplan-common ==0.9.0
   - numpy
-  - pinocchio-python >=4.1.0,<5.0.0
-  - roboplan-example-models-python ==0.8.0
+  - pinocchio-python
+  - roboplan-example-models-python ==0.9.0
   - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
-  - octomap >=1.10.1,<1.11.0a0
-  - nanobind-abi ==22
-  - qhull >=2020.2,<2020.3.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   - python_abi 3.12.* *_cp312
+  - octomap >=2.0.1,<2.1.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - nanobind-abi ==22
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-core-python >=0.8.0,<0.8.1.0a0
+    - roboplan-core-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 272591
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-example-models-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: 6326987261a0463eb5522f6ab918141104d511b0f4c888ba3e91b82f7d1db2bd
-  md5: 4321de9b5087c1045daf86af589b0a47
+  size: 279529
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-example-models-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: 7911246470dc0fc0ac505a0f11b2dd05545f5b7a0fd1d4822043757342e3016e
+  md5: 44a1e57b94e602e7e072aaf6f7ddbc86
   depends:
   - python
-  - roboplan-common ==0.8.0
+  - roboplan-common ==0.9.0
   - numpy
-  - pinocchio-python >=4.1.0,<5.0.0
+  - pinocchio-python
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - libroboplan-example-models >=0.8.0,<0.8.1.0a0
   - nanobind-abi ==22
   - python_abi 3.12.* *_cp312
+  - libroboplan-example-models >=0.9.0,<0.9.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-example-models-python >=0.8.0,<0.8.1.0a0
+    - roboplan-example-models-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 72945
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-oink-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: cc411626d15a28ddad4988efbff55e049152f53167023f6ffd73c41349fe6a7e
-  md5: 837890e5bae446c1f168f56852691382
+  size: 73159
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-oink-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: 2090311f04e137a48836f24164eadd0d207c01b692f06fed8360f841ee46abe6
+  md5: 2aaeb6156bdf35d7027f3a5a24c43246
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
+  - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
-  - __glibc >=2.17,<3.0.a0
-  - python_abi 3.12.* *_cp312
+  - libroboplan-oink >=0.9.0,<0.9.1.0a0
   - nanobind-abi ==22
-  - libroboplan-oink >=0.8.0,<0.8.1.0a0
+  - python_abi 3.12.* *_cp312
   - qhull >=2020.2,<2020.3.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-oink-python >=0.8.0,<0.8.1.0a0
+    - roboplan-oink-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 159523
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-python-0.8.0-hfc2019e_1.conda
-  sha256: 06a007f57dd171d8dd3244b37ba9594dd47a4854d511f8389eaf2b360f3227b1
-  md5: 0f5319865d6fb16eacaebbc7e6393038
+  size: 159837
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-python-0.9.0-hfc2019e_0.conda
+  sha256: 9ca1531fc4bb56d7f180c311089cc7c8ba898762c196320719273998730f4a6c
+  md5: 4edb069e21f6acb1232c5417d578a7d4
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
-  - roboplan-oink-python ==0.8.0
-  - roboplan-rrt-python ==0.8.0
-  - roboplan-simple-ik-python ==0.8.0
-  - roboplan-toppra-python ==0.8.0
-  - roboplan-cartesian-planning-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
+  - roboplan-oink-python ==0.9.0
+  - roboplan-rrt-python ==0.9.0
+  - roboplan-simple-ik-python ==0.9.0
+  - roboplan-toppra-python ==0.9.0
+  - roboplan-cartesian-planning-python ==0.9.0
   license: MIT
+  license_family: MIT
   run_exports: {}
-  size: 7701
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-rrt-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: 42f7174d6e9973132005c0a471965bf7e49bb31ce4277202dea4a5b228c8eac7
-  md5: 2f8220173f1faac38933ff8584f194d1
+  size: 7601
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-rrt-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: 44a217618fc8a4806f2e44e91bb8457ad61381d0588f75b8bb01eb7d2e9f0621
+  md5: fdab328ca7bdc16abf83ae70dc543074
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - qhull >=2020.2,<2020.3.0a0
-  - python_abi 3.12.* *_cp312
-  - nanobind-abi ==22
   - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libroboplan-rrt >=0.8.0,<0.8.1.0a0
+  - nanobind-abi ==22
+  - libroboplan-rrt >=0.9.0,<0.9.1.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - python_abi 3.12.* *_cp312
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-rrt-python >=0.8.0,<0.8.1.0a0
+    - roboplan-rrt-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 123501
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-simple-ik-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: 643ae3bd73b0fef4dd399a02b9fb10c79a1a97d48c6cfd8a175854778737cde8
-  md5: e77b4df6314cfb9bbf5c483e10674bb5
+  size: 124817
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-simple-ik-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: 0b4b0218aa79376c817c1d8e7e3f8b0aca9cff9501f7e24921a8331c66f64328
+  md5: 70fe2a56b6659e76908085a72da02b36
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
+  - python_abi 3.12.* *_cp312
+  - libroboplan-simple-ik >=0.9.0,<0.9.1.0a0
   - qhull >=2020.2,<2020.3.0a0
   - nanobind-abi ==22
-  - libroboplan-simple-ik >=0.8.0,<0.8.1.0a0
-  - python_abi 3.12.* *_cp312
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-simple-ik-python >=0.8.0,<0.8.1.0a0
+    - roboplan-simple-ik-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 103432
-  timestamp: 1795112409989
-- conda: https://prefix.dev/conda-forge/linux-64/roboplan-toppra-python-0.8.0-np2py312hbfe1cb0_1.conda
-  sha256: 0062e4e25c5b47f8b2eecb7a54927c95371d78ee18f33418ca571d213c39443b
-  md5: cd5b3c7fab2e308729884bf3f8f200d8
+  size: 108482
+  timestamp: 1797273740293
+- conda: https://prefix.dev/conda-forge/linux-64/roboplan-toppra-python-0.9.0-np2py312h5500e63_0.conda
+  sha256: d4cc5719d694e7fd00b71e7f25494a5d88a02ebeec809e8cb71a408c01d593ba
+  md5: 6f852e438b7656446f386790563285c8
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - libroboplan-toppra >=0.8.0,<0.8.1.0a0
-  - qhull >=2020.2,<2020.3.0a0
   - python_abi 3.12.* *_cp312
   - nanobind-abi ==22
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-toppra >=0.9.0,<0.9.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-toppra-python >=0.8.0,<0.8.1.0a0
+    - roboplan-toppra-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 115010
-  timestamp: 1795112409989
+  size: 119755
+  timestamp: 1797273740293
 - conda: https://prefix.dev/conda-forge/linux-64/ruby-4.0.10-h462e025_1.conda
   sha256: 2d19fbf241c9be1d17ad187efb6f00170cb676b148cbcafc06b3fe5087c0320e
   md5: c039852d94a44dd23cabc8861cbffdb9
@@ -6432,30 +6450,30 @@ packages:
   run_exports: {}
   size: 26647932
   timestamp: 1795144570905
-- conda: https://prefix.dev/conda-forge/linux-aarch64/coal-python-3.0.4-np2py312h8d9245a_2.conda
-  sha256: 3279772cea629b7b0408e40533997b263d9e6b8841b0c786cc2b170fbdda038d
-  md5: de93f03a11cb35a47e689f3cf4afa37d
+- conda: https://prefix.dev/conda-forge/linux-aarch64/coal-python-3.0.4-np2py312hda00374_4.conda
+  sha256: 9e6ff98828c0c6ca3217b57b4c9762b1c84d860ef6b84ce293929c8700fa4a16
+  md5: 8b71569cf9e6610dd0d876c823049e3e
   depends:
   - python
   - numpy
-  - libcoal ==3.0.4 h6743baf_2
-  - libstdcxx >=15
+  - libcoal ==3.0.4 h4216fdb_4
   - libgcc >=15
-  - assimp >=6.0.5,<7.0a0
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - qhull >=2020.2,<2020.3.0a0
-  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - octomap >=1.10.1,<1.11.0a0
-  - libboost-python >=1.90.0,<1.91.0a0
-  - python_abi 3.12.* *_cp312
-  - numpy >=1.25,<3
-  - eigenpy >=3.13.0,<3.13.1.0a0
+  - libstdcxx >=15
   - libboost >=1.90.0,<1.91.0a0
+  - python_abi 3.12.* *_cp312
+  - qhull >=2020.2,<2020.3.0a0
+  - eigenpy >=4.0.0,<4.0.1.0a0
+  - assimp >=6.0.6,<7.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  - octomap >=2.0.1,<2.1.0a0
+  - numpy >=1.25,<3
+  - libboost-python >=1.90.0,<1.91.0a0
+  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
   license: BSD-3-Clause
   license_family: BSD
   run_exports: {}
-  size: 1550872
-  timestamp: 1791205657699
+  size: 1552146
+  timestamp: 1796724213894
 - conda: https://prefix.dev/conda-forge/linux-aarch64/colcon-common-extensions-0.3.0-py312h3262aca_5.conda
   sha256: 3d74b156db36043a8f59a9cbee1dfdb470a383d43c2c55996cdc0267c33f2d33
   md5: 532af9cd89814730ceaf32f85c415c69
@@ -6630,9 +6648,9 @@ packages:
     - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
   size: 14651
   timestamp: 1788951263297
-- conda: https://prefix.dev/conda-forge/linux-aarch64/eigenpy-3.13.0-np2py312h630d85e_1.conda
-  sha256: 0ce471b8dcda2031aceffae0f1fd787316bddbab5821c377f9866521937d3d7e
-  md5: d0223b714d8c15bdf119e539c5a3acf3
+- conda: https://prefix.dev/conda-forge/linux-aarch64/eigenpy-4.0.0-np2py312h807587f_1.conda
+  sha256: e6541843cd390057bc2869044b51bbf1a275f0c341a29fb9e1659eea98c87b5b
+  md5: e63cf834a8ef00671e1ef2196abe735d
   depends:
   - libboost-python-devel
   - python
@@ -6640,16 +6658,16 @@ packages:
   - libstdcxx >=15
   - libgcc >=15
   - numpy >=1.25,<3
-  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - python_abi 3.12.* *_cp312
   - libboost-python >=1.90.0,<1.91.0a0
+  - python_abi 3.12.* *_cp312
+  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
   license: BSD-2-Clause
   license_family: BSD
   run_exports:
     weak:
-    - eigenpy >=3.13.0,<3.13.1.0a0
-  size: 3960477
-  timestamp: 1790159732467
+    - eigenpy >=4.0.0,<4.0.1.0a0
+  size: 3932720
+  timestamp: 1796309143790
 - conda: https://prefix.dev/conda-forge/linux-aarch64/elfutils-0.194-h7d8af26_0.conda
   sha256: d2b2ed4df25ed78f3fe50ce940ddb4843f71c29a6f523eb43e6323ad1ed92485
   md5: bc17eca791cf9c86a8c144d36fd369c7
@@ -7619,27 +7637,27 @@ packages:
     - libclang13 >=23.1.6
   size: 15694952
   timestamp: 1795075408223
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libcoal-3.0.4-h6743baf_2.conda
-  sha256: 80362aa130a8c75371d32ffa47d0f2e5796bde9d3e96619ceaf63ceed89c0717
-  md5: 955b0225af40c35d3e472861caa5d8c6
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libcoal-3.0.4-h4216fdb_4.conda
+  sha256: 36be21ba3f3eea054078b21d6d4918975a9f77ae0aed861cb59dafeaf49d022d
+  md5: f7c0768d232d39582d35a1e2ac7cf7e5
   depends:
   - eigen
   - libboost-devel
   - qhull-static
   - libstdcxx >=15
   - libgcc >=15
-  - libboost >=1.90.0,<1.91.0a0
+  - assimp >=6.0.6,<7.0a0
   - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - octomap >=1.10.1,<1.11.0a0
-  - assimp >=6.0.5,<7.0a0
   - qhull >=2020.2,<2020.3.0a0
+  - libboost >=1.90.0,<1.91.0a0
+  - octomap >=2.0.1,<2.1.0a0
   license: BSD-3-Clause
   license_family: BSD
   run_exports:
     weak:
     - libcoal >=3.0.4,<3.0.5.0a0
-  size: 1656435
-  timestamp: 1791205657699
+  size: 1654686
+  timestamp: 1796724213894
 - conda: https://prefix.dev/conda-forge/linux-aarch64/libcups-2.3.3-h4f2b762_6.conda
   sha256: 41b04f995c9f63af8c4065a35931e46cbc2fdd6b9bf7e4c19f90d53cbb2bc8e5
   md5: 67828c963b17db7dc989fe5d509ef04a
@@ -8566,32 +8584,33 @@ packages:
     - libpciaccess >=0.19,<0.20.0a0
   size: 31035
   timestamp: 1785971703914
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libpinocchio-4.1.0-h2d5f279_1.conda
-  sha256: 3547716f65ffa4ba967e4b01e7e6c52ce3472feb4d01d84dd22bb35ef0a11ddc
-  md5: 65b0ecf6133b7c56c3937910c6659915
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libpinocchio-4.1.0-haa686e8_2.conda
+  sha256: 652fa77f1d42d2b6b88806b266e8fc640c255fce1ae4b10152aabb5d1eca5bcf
+  md5: b9a8146151260bf3de3e807cb39a8941
   depends:
   - libboost-devel
   - qhull-static
-  - libstdcxx >=14
-  - libgcc >=14
+  - libgcc >=15
   - _openmp_mutex >=4.5
-  - casadi >=3.7.2,<3.8.0a0
-  - libgz-math >=9.2.0,<10.0a0
-  - libsdformat >=16.1.0,<17.0a0
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - qhull >=2020.2,<2020.3.0a0
-  - urdfdom_headers >=3.0.0,<4.0a0
-  - urdfdom >=6.0.0,<7.0a0
-  - console_bridge >=1.0.2,<1.1.0a0
+  - libstdcxx >=15
+  - libgz-math >=9.3.0,<10.0a0
   - libboost >=1.90.0,<1.91.0a0
+  - casadi >=3.7.2,<3.8.0a0
+  - urdfdom_headers >=3.0.1,<4.0a0
+  - urdfdom >=6.0.2,<7.0a0
+  - console_bridge >=1.0.2,<1.1.0a0
+  - libsdformat >=16.1.0,<17.0a0
+  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
+  - octomap >=2.0.1,<2.1.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
   license: BSD-2-Clause
   license_family: BSD
   run_exports:
     weak:
     - libpinocchio >=4.1.0,<4.1.1.0a0
-  size: 5376222
-  timestamp: 1784113998444
+  size: 5406665
+  timestamp: 1796996250383
 - conda: https://prefix.dev/conda-forge/linux-aarch64/libpng-1.6.59-hf9b7768_0.conda
   sha256: 11a8f519c148e9ce968b78ee718965a1166af135321e1803941ee6f92bd5862c
   md5: 233277975364a1c4c79ca15daaa0f49f
@@ -8675,121 +8694,128 @@ packages:
     - libraw >=0.22.3,<0.23.0a0
   size: 797309
   timestamp: 1793041625040
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-cartesian-planning-0.8.0-h6309326_1.conda
-  sha256: 297914bfd0cd2f4ea8a49b3f939e2c4c72d0892a49f7f93d2ee76bcbe4b2b8e0
-  md5: d25b70eac8e7724dcdd42345a0f65547
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-cartesian-planning-0.9.0-h4e1d805_0.conda
+  sha256: 072d9156a1ca8dd0598ea0fdc93a8d0e901b7ea0b45968909db3e20a28179d6a
+  md5: 8acab3fe89037431978efa468ddd7909
   depends:
   - libstdcxx >=15
   - libgcc >=15
-  - qhull >=2020.2,<2020.3.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
-  - libroboplan-toppra >=0.8.0,<0.8.1.0a0
-  - libroboplan-oink >=0.8.0,<0.8.1.0a0
+  - libroboplan-toppra >=0.9.0,<0.9.1.0a0
   - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-oink >=0.9.0,<0.9.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-cartesian-planning >=0.8.0,<0.8.1.0a0
-  size: 106229
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-core-0.8.0-h6309326_1.conda
-  sha256: 09f23fc13844b20e7d63f7763ead1f83bd32a0e123c427a3eab01401a6bbdae5
-  md5: f4768f714d88cd327c1e365a8384e6ff
+    - libroboplan-cartesian-planning >=0.9.0,<0.9.1.0a0
+  size: 107825
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-core-0.9.0-h4e1d805_0.conda
+  sha256: f7a02b81dc09dd9c9f54a9929f5125cf9f8016a1dae0be9bf5d3b784ff6b8a03
+  md5: e45b5074e54ed647ff45d8ea23adb910
   depends:
   - cpp-expected
   - libstdcxx >=15
   - libgcc >=15
-  - libpinocchio >=4.1.0,<4.1.1.0a0
   - tinyxml2 >=11.0.0,<11.1.0a0
   - yaml-cpp >=0.8.0,<0.9.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
-  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  license: MIT
-  run_exports:
-    weak:
-    - libroboplan-core >=0.8.0,<0.8.1.0a0
-  size: 469308
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-example-models-0.8.0-h6309326_1.conda
-  sha256: c2c356373932ac25925e512aab5a8ad0205ac807a13771d58b632d5b1631fe9a
-  md5: 5ebe407395f435be19f5f75d26a71ef1
-  depends:
-  - libstdcxx >=15
-  - libgcc >=15
-  license: MIT
-  run_exports:
-    weak:
-    - libroboplan-example-models >=0.8.0,<0.8.1.0a0
-  size: 29408054
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-oink-0.8.0-h6309326_1.conda
-  sha256: 390b3fcdb916106f8f98f4a8ee839f50eeaeba8c16bf0c1b6be743c7bafd83ac
-  md5: 1ed10e7f6a9f75269b60c6d5c0eab20f
-  depends:
-  - libstdcxx >=15
-  - libgcc >=15
   - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libcoal >=3.0.4,<3.0.5.0a0
   - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - qhull >=2020.2,<2020.3.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-oink >=0.8.0,<0.8.1.0a0
-  size: 392616
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-rrt-0.8.0-h6309326_1.conda
-  sha256: aee43dc5ba07543237bac9e1ba42a254d279dbf7423c6d139aefe2314b0c7b48
-  md5: 1565ee0ccfb453e7b854d86ca43f6c50
+    - libroboplan-core >=0.9.0,<0.9.1.0a0
+  size: 518503
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-example-models-0.9.0-h4e1d805_0.conda
+  sha256: 806ab867ad8f93e64359b3134976cbcd0e10c55705e84c8cdd9b8bf2dac36163
+  md5: a0fb150782e6fed11b7a9623c4bf18ad
   depends:
   - libstdcxx >=15
   - libgcc >=15
-  - libcoal >=3.0.4,<3.0.5.0a0
-  - libpinocchio >=4.1.0,<4.1.1.0a0
-  - qhull >=2020.2,<2020.3.0a0
-  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-rrt >=0.8.0,<0.8.1.0a0
-  size: 115870
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-simple-ik-0.8.0-h6309326_1.conda
-  sha256: 1aef3e6177c0696337a8e9d208234a222ed0a4f60a0332f667b1415d223a305e
-  md5: dbd34a6be562ba7e7ff1e2185ffd9c5d
+    - libroboplan-example-models >=0.9.0,<0.9.1.0a0
+  size: 29408458
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-oink-0.9.0-h4e1d805_0.conda
+  sha256: 586fb5505d1e91ff784b96f548807c30bdd0b3ba8a4745336620615eee79dd03
+  md5: fd8d876c894d65ed72a0fdcb37c7895b
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - qhull >=2020.2,<2020.3.0a0
-  - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - libpinocchio >=4.1.0,<4.1.1.0a0
   - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-simple-ik >=0.8.0,<0.8.1.0a0
-  size: 145540
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-toppra-0.8.0-h6309326_1.conda
-  sha256: 89ccc7d819ab802bdd3502a1835d2021a83bf48f663a28e8c4a1a5003b389d90
-  md5: 91f6aa08897b7ce2cc0a9a27bf676c07
+    - libroboplan-oink >=0.9.0,<0.9.1.0a0
+  size: 389368
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-rrt-0.9.0-h4e1d805_0.conda
+  sha256: c5030d466b89f22ad1e2f365037a1d6bc4de9af7335d5e3231ced4f3069f7f62
+  md5: afb0f3568fcecf43eb5aaef1f7a16f29
+  depends:
+  - libstdcxx >=15
+  - libgcc >=15
+  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  - libpinocchio >=4.1.0,<4.1.1.0a0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libroboplan-rrt >=0.9.0,<0.9.1.0a0
+  size: 116449
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-simple-ik-0.9.0-h4e1d805_0.conda
+  sha256: 80dc04f7f60c5623b0766ffaf7d31cf35c7b556e201512baf2cb5545621426d6
+  md5: 7ff36d73e719e08cb72b76f6e7a67a96
+  depends:
+  - libstdcxx >=15
+  - libgcc >=15
+  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
+  - libcoal >=3.0.4,<3.0.5.0a0
+  - libpinocchio >=4.1.0,<4.1.1.0a0
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - libroboplan-simple-ik >=0.9.0,<0.9.1.0a0
+  size: 146192
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/libroboplan-toppra-0.9.0-h4e1d805_0.conda
+  sha256: 313be52de38e6d11736db1658379de0d3feac15bbd00314d862f74b0de473717
+  md5: e5783ee3fc112dcffbf8ecd274c5f09c
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - libtoppra >=0.6.11,<0.6.12.0a0
+  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
   - qhull >=2020.2,<2020.3.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
-  - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - libroboplan-toppra >=0.8.0,<0.8.1.0a0
-  size: 87834
-  timestamp: 1795112421114
+    - libroboplan-toppra >=0.9.0,<0.9.1.0a0
+  size: 89221
+  timestamp: 1797273743528
 - conda: https://prefix.dev/conda-forge/linux-aarch64/librsvg-2.62.4-ha90e91f_0.conda
   sha256: 4692f158b2a2e79f299904e0d3ce91a0b05a58c243748bef78d9d08bf4c38348
   md5: c2b673a618c2a0134e0ca570398c7c6d
@@ -9438,9 +9464,9 @@ packages:
     - numpy >=1.25,<3
   size: 8011392
   timestamp: 1794816445032
-- conda: https://prefix.dev/conda-forge/linux-aarch64/octomap-1.10.1-h45ce4d5_1.conda
-  sha256: 55dbfaecc12e7452d1bf16d0abaed5277ace36045ccafa712259a413342a09f0
-  md5: 95578310970237a2d7125931339f6b51
+- conda: https://prefix.dev/conda-forge/linux-aarch64/octomap-2.0.1-h45ce4d5_0.conda
+  sha256: fa9d857aacba26b01bf1af48348b9d7aac4cd569d5fc8b4e682bbf08bf626e55
+  md5: 02649bbba7557683b458296512bbc1f2
   depends:
   - libstdcxx >=15
   - libgcc >=15
@@ -9448,9 +9474,9 @@ packages:
   license_family: BSD
   run_exports:
     weak:
-    - octomap >=1.10.1,<1.11.0a0
-  size: 274351
-  timestamp: 1790285664241
+    - octomap >=2.0.1,<2.1.0a0
+  size: 301971
+  timestamp: 1795686213581
 - conda: https://prefix.dev/conda-forge/linux-aarch64/openexr-3.5.4-h471631d_0.conda
   sha256: 1a21836b39e17b338eea217b020bed7082654498f117ad9e24392b5fdff7ff64
   md5: 7a271e41be432031f05eb87b369b8b1e
@@ -9595,28 +9621,29 @@ packages:
     - pcre2 >=10.49,<10.50.0a0
   size: 1209693
   timestamp: 1793902468976
-- conda: https://prefix.dev/conda-forge/linux-aarch64/pinocchio-python-4.1.0-np2py312h8b193ea_1.conda
-  sha256: 3a0104a70467abf8398805f40a9086bbfe5f98ae9a171869d7821b5137cb51af
-  md5: edaeafa3df9e6d9d7f3b5dfee9ed4aba
+- conda: https://prefix.dev/conda-forge/linux-aarch64/pinocchio-python-4.1.0-np2py312h111be1b_2.conda
+  sha256: 15cbb3474d2ce866bcd0ac9d3980d816ac60478f5600711eacf7a4654ecd1089
+  md5: 28dd95383e3b949d8bc3b86b195cb5ef
   depends:
   - python
   - coal-python
-  - libpinocchio ==4.1.0 h2d5f279_1
-  - libstdcxx >=14
-  - libgcc >=14
-  - casadi >=3.7.2,<3.8.0a0
+  - libpinocchio ==4.1.0 haa686e8_2
+  - libgcc >=15
+  - libstdcxx >=15
   - eigen-abi >=5.0.1.100,<5.0.1.101.0a0
-  - libboost >=1.90.0,<1.91.0a0
-  - eigenpy >=3.13.0,<3.13.1.0a0
   - numpy >=1.25,<3
+  - eigenpy >=4.0.0,<4.0.1.0a0
   - libboost-python >=1.90.0,<1.91.0a0
+  - libboost >=1.90.0,<1.91.0a0
   - python_abi 3.12.* *_cp312
   - libpinocchio >=4.1.0,<4.1.1.0a0
+  - casadi >=3.7.2,<3.8.0a0
+  - libcoal ==3.0.4 h4216fdb_4
   license: BSD-2-Clause
   license_family: BSD
   run_exports: {}
-  size: 15089207
-  timestamp: 1784113998444
+  size: 15043340
+  timestamp: 1796996250383
 - conda: https://prefix.dev/conda-forge/linux-aarch64/pixman-0.46.4-h7ac5ae9_3.conda
   sha256: ed718d35c744ceef33063b5686f27b4b8d30d4065485e24efafb248658ee83b5
   md5: c5f34596fc05afb9ccc2782c42bcfcc5
@@ -9883,187 +9910,196 @@ packages:
     - rhash >=1.4.6,<2.0a0
   size: 211434
   timestamp: 1786731457243
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-cartesian-planning-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: 305046248da5c6ddecd460fdd4bbc1f0f7003d6dcb590440b5b1b1b0a6097340
-  md5: 1224dfb4906916c49d2f218ff6f02b23
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-cartesian-planning-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: 8b1c72fcdeee174bd392d1166114e7f4182f7d507d6afe472924a7bf01450ecc
+  md5: d7a261223bdf5400ab3c6650aa1bf101
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
-  - roboplan-oink-python ==0.8.0
-  - roboplan-toppra-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
+  - roboplan-oink-python ==0.9.0
+  - roboplan-toppra-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
-  - python_abi 3.12.* *_cp312
-  - libroboplan-oink >=0.8.0,<0.8.1.0a0
-  - libroboplan-cartesian-planning >=0.8.0,<0.8.1.0a0
   - nanobind-abi ==22
+  - libroboplan-oink >=0.9.0,<0.9.1.0a0
+  - libroboplan-cartesian-planning >=0.9.0,<0.9.1.0a0
+  - python_abi 3.12.* *_cp312
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-cartesian-planning-python >=0.8.0,<0.8.1.0a0
+    - roboplan-cartesian-planning-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 111412
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-common-0.8.0-np2py312h122dcda_1.conda
-  sha256: ea403c71f55b8ff6a1a730338ea14595de26ab6783347b5a5be65cba0c7c86c2
-  md5: 97969a90a8f0aa75b4896d9f32463f76
+  size: 111672
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-common-0.9.0-np2py312ha6abc67_0.conda
+  sha256: 258969dde819b383d7027db9bb9c59b93fa5e7ca9b59fddf10dbdbcfca7a8219
+  md5: e9f00ad48241e65f74d3f9096085606f
   depends:
   - python
   - python_abi 3.12.* *_cp312
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-common >=0.8.0,<0.8.1.0a0
-  size: 31150
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-core-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: 3daf51884cfaf5f8fce8b760d34efe3219cfe3daa52bd1f6ded99b7be51f81a8
-  md5: e8c913d96069003dc5fb0f57989fd940
+    - roboplan-common >=0.9.0,<0.9.1.0a0
+  size: 31240
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-core-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: 0e9e0aa4f8ab7b08575b85176c6d47187eb54ae4f28a8ea033041302ef5372b2
+  md5: bdc44870a0e14289977218f91e99677d
   depends:
   - python
-  - roboplan-common ==0.8.0
+  - roboplan-common ==0.9.0
   - numpy
-  - pinocchio-python >=4.1.0,<5.0.0
-  - roboplan-example-models-python ==0.8.0
+  - pinocchio-python
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
-  - octomap >=1.10.1,<1.11.0a0
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-core >=0.9.0,<0.9.1.0a0
   - libcoal >=3.0.4,<3.0.5.0a0
-  - libroboplan-core >=0.8.0,<0.8.1.0a0
   - python_abi 3.12.* *_cp312
   - nanobind-abi ==22
-  - qhull >=2020.2,<2020.3.0a0
+  - octomap >=2.0.1,<2.1.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-core-python >=0.8.0,<0.8.1.0a0
+    - roboplan-core-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 260889
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-example-models-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: 097baf07e83b51e405c36c605cda451961ae9d0402fc1f6dad09b86c8b866272
-  md5: 56b002033f36c667a5a739ddca772705
+  size: 268227
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-example-models-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: e930491eb8f45de24504c31e728f4925703a3223555e63e5765023f731a7c814
+  md5: 6fbf4238564a5926104b99863e2ac566
   depends:
   - python
-  - roboplan-common ==0.8.0
+  - roboplan-common ==0.9.0
   - numpy
-  - pinocchio-python >=4.1.0,<5.0.0
+  - pinocchio-python
   - libstdcxx >=15
   - libgcc >=15
+  - libroboplan-example-models >=0.9.0,<0.9.1.0a0
   - python_abi 3.12.* *_cp312
-  - libroboplan-example-models >=0.8.0,<0.8.1.0a0
   - nanobind-abi ==22
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-example-models-python >=0.8.0,<0.8.1.0a0
+    - roboplan-example-models-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 70899
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-oink-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: d91e7aefd5cf464741cde5a6045f06da1ad5a73a7378878bc16502412556ed0d
-  md5: f6dcd6e191f1d8d03f9bd847c1a6aabd
+  size: 70992
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-oink-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: bf9c4f43a0153c9e78d01479d845b3fb97f1c038f2faf4cf062af62ba38b4c49
+  md5: bbf5e25f57d0367ae46f9184c5a8c4c7
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
-  - nanobind-abi ==22
-  - python_abi 3.12.* *_cp312
   - qhull >=2020.2,<2020.3.0a0
-  - libroboplan-oink >=0.8.0,<0.8.1.0a0
+  - nanobind-abi ==22
+  - libroboplan-oink >=0.9.0,<0.9.1.0a0
+  - python_abi 3.12.* *_cp312
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-oink-python >=0.8.0,<0.8.1.0a0
+    - roboplan-oink-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 151680
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-python-0.8.0-h22914b5_1.conda
-  sha256: 869c1948ea3fc4969c2a67fc784f20f4bd58f050cdd36e7969cd66d33404783e
-  md5: 4f1702c68343328fb6da224b016747b1
+  size: 152041
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-python-0.9.0-h22914b5_0.conda
+  sha256: 59e4231cb672ecc42de4c2f6c5f33347d1c596383ab90b87c8264d192e229df5
+  md5: 43cf54823fb245ad808b1e8003fcb372
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
-  - roboplan-oink-python ==0.8.0
-  - roboplan-rrt-python ==0.8.0
-  - roboplan-simple-ik-python ==0.8.0
-  - roboplan-toppra-python ==0.8.0
-  - roboplan-cartesian-planning-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
+  - roboplan-oink-python ==0.9.0
+  - roboplan-rrt-python ==0.9.0
+  - roboplan-simple-ik-python ==0.9.0
+  - roboplan-toppra-python ==0.9.0
+  - roboplan-cartesian-planning-python ==0.9.0
   license: MIT
+  license_family: MIT
   run_exports: {}
-  size: 7703
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-rrt-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: 0527e68ec14f4df5546af62bfd4f6d68e73496374a7adb036c5ecf689fd1f347
-  md5: 00740611bae015b20d7f8c5e005b15cb
+  size: 7604
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-rrt-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: 48fd3afb4af8bbbef84d95a03c3419923dcc8500b3ef050ff08349f361b5b528
+  md5: 0791aa779ae49fad9c33396d426af136
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
-  - qhull >=2020.2,<2020.3.0a0
-  - python_abi 3.12.* *_cp312
-  - nanobind-abi ==22
   - libpinocchio >=4.1.0,<4.1.1.0a0
-  - libroboplan-rrt >=0.8.0,<0.8.1.0a0
-  license: MIT
-  run_exports:
-    weak:
-    - roboplan-rrt-python >=0.8.0,<0.8.1.0a0
-    - nanobind-abi >=22,<23.0a0
-  size: 129518
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-simple-ik-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: 2e5d90ef65ef029f0c3e59385e520c526a12f47a621c05befe16638b388295b5
-  md5: 0c683c7d243038795ece25af3b3f23ad
-  depends:
-  - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
-  - libstdcxx >=15
-  - libgcc >=15
-  - libroboplan-simple-ik >=0.8.0,<0.8.1.0a0
   - nanobind-abi ==22
   - python_abi 3.12.* *_cp312
+  - libroboplan-rrt >=0.9.0,<0.9.1.0a0
   - qhull >=2020.2,<2020.3.0a0
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-simple-ik-python >=0.8.0,<0.8.1.0a0
+    - roboplan-rrt-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 97670
-  timestamp: 1795112421114
-- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-toppra-python-0.8.0-np2py312h122dcda_1.conda
-  sha256: 650c341d9d14d638a35d176d7bf679a8e34b8824b9d1e01cb80889fe23571a31
-  md5: 47388b4f24fa124851426ac456c1d727
+  size: 130828
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-simple-ik-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: 592946e1f6a4701d94aa42c542c642b263f858cf19a06a91aaa4d5bfc9936d7d
+  md5: e7659213c45f383920a965e206cdf154
   depends:
   - python
-  - roboplan-common ==0.8.0
-  - roboplan-core-python ==0.8.0
-  - roboplan-example-models-python ==0.8.0
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
   - libstdcxx >=15
   - libgcc >=15
-  - libroboplan-toppra >=0.8.0,<0.8.1.0a0
-  - nanobind-abi ==22
-  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-simple-ik >=0.9.0,<0.9.1.0a0
   - python_abi 3.12.* *_cp312
+  - qhull >=2020.2,<2020.3.0a0
+  - nanobind-abi ==22
   license: MIT
+  license_family: MIT
   run_exports:
     weak:
-    - roboplan-toppra-python >=0.8.0,<0.8.1.0a0
+    - roboplan-simple-ik-python >=0.9.0,<0.9.1.0a0
     - nanobind-abi >=22,<23.0a0
-  size: 108699
-  timestamp: 1795112421114
+  size: 102645
+  timestamp: 1797273743528
+- conda: https://prefix.dev/conda-forge/linux-aarch64/roboplan-toppra-python-0.9.0-np2py312ha6abc67_0.conda
+  sha256: d0f2187abc10c5c5b9aa9a929ab2419b2a7975102cf46a71b630cb11ff8da142
+  md5: 762d66a903c48d3982891cc39c7c3de8
+  depends:
+  - python
+  - roboplan-common ==0.9.0
+  - roboplan-core-python ==0.9.0
+  - roboplan-example-models-python ==0.9.0
+  - libstdcxx >=15
+  - libgcc >=15
+  - python_abi 3.12.* *_cp312
+  - qhull >=2020.2,<2020.3.0a0
+  - libroboplan-toppra >=0.9.0,<0.9.1.0a0
+  - nanobind-abi ==22
+  license: MIT
+  license_family: MIT
+  run_exports:
+    weak:
+    - roboplan-toppra-python >=0.9.0,<0.9.1.0a0
+    - nanobind-abi >=22,<23.0a0
+  size: 111955
+  timestamp: 1797273743528
 - conda: https://prefix.dev/conda-forge/linux-aarch64/ruby-4.0.10-hfe717c7_1.conda
   sha256: 8df654778dc62a2ee2508ceaf7faf6eb254dfd9e4d4fff35cb50a315a643bbee
   md5: ca4027749688202c8553a747e7aae0b9

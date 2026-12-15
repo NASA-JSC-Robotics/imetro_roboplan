@@ -635,7 +635,7 @@ class RoboplanPlanningServer(Node):
         planner can leave ~1e-3 residuals there, which the joint trajectory
         controller rejects as a non-stopping trajectory.
         """
-        ros_traj = toJointTrajectory(traj)
+        ros_traj = toJointTrajectory(traj, self._scene)
         if ros_traj.points:
             last = ros_traj.points[-1]
             last.velocities = [0.0] * len(last.velocities)
